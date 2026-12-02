@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T22:00:36.647Z",
+  "fetchedAt": "2026-12-02T01:00:37.505Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -317,9 +317,9 @@
       "release": "Recession Indicators Series",
       "releaseUrl": "http://www.oecd.org/std/leading-indicators/oecdcompositeleadingindicatorsreferenceturningpointsandcomponentseries.htm",
       "firstDate": "1854-12-01",
-      "lastDate": "2026-10-01",
-      "observations": 2063,
-      "fredUpdated": "2026-11-02 18:02:26-06",
+      "lastDate": "2026-11-01",
+      "observations": 2064,
+      "fredUpdated": "2026-12-01 18:02:58-06",
       "fredUrl": "https://fred.stlouisfed.org/series/USREC",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USREC",
       "localCsv": "/data/fred/USREC.csv"
