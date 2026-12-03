@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T13:21:39.400Z",
+  "fetchedAt": "2026-12-03T16:00:40.231Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -421,7 +421,7 @@
       "firstDate": "1992-02-01",
       "lastDate": "2026-10-01",
       "observations": 417,
-      "fredUpdated": "2026-11-25 07:33:32-06",
+      "fredUpdated": "2026-12-03 09:36:51-06",
       "fredUrl": "https://fred.stlouisfed.org/series/ADXTNO",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ADXTNO",
       "localCsv": "/data/fred/ADXTNO.csv"
