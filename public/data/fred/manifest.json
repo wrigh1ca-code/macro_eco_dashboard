@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T16:00:40.231Z",
+  "fetchedAt": "2026-12-03T19:00:36.769Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -283,9 +283,9 @@
       "release": "Primary Mortgage Market Survey",
       "releaseUrl": "http://www.freddiemac.com/pmms/",
       "firstDate": "1971-04-02",
-      "lastDate": "2026-11-25",
-      "observations": 2905,
-      "fredUpdated": "2026-11-25 11:03:04-06",
+      "lastDate": "2026-12-03",
+      "observations": 2906,
+      "fredUpdated": "2026-12-03 11:03:28-06",
       "fredUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
       "localCsv": "/data/fred/MORTGAGE30US.csv"
