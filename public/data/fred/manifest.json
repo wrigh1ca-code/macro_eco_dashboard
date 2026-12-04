@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T13:00:38.764Z",
+  "fetchedAt": "2026-12-04T16:00:36.344Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -62,9 +62,9 @@
       "release": "Secured Overnight Financing Rate Data",
       "releaseUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "firstDate": "2018-04-03",
-      "lastDate": "2026-12-02",
-      "observations": 2164,
-      "fredUpdated": "2026-12-03 07:02:39-06",
+      "lastDate": "2026-12-03",
+      "observations": 2165,
+      "fredUpdated": "2026-12-04 07:02:23-06",
       "fredUrl": "https://fred.stlouisfed.org/series/SOFR",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
       "localCsv": "/data/fred/SOFR.csv"
@@ -215,9 +215,9 @@
       "release": "Employment Situation",
       "releaseUrl": "http://www.bls.gov/ces/",
       "firstDate": "1948-01-01",
-      "lastDate": "2026-10-01",
-      "observations": 945,
-      "fredUpdated": "2026-11-06 09:43:15-06",
+      "lastDate": "2026-11-01",
+      "observations": 946,
+      "fredUpdated": "2026-12-04 07:50:37-06",
       "fredUrl": "https://fred.stlouisfed.org/series/UNRATE",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE",
       "localCsv": "/data/fred/UNRATE.csv"
@@ -232,9 +232,9 @@
       "release": "Employment Situation",
       "releaseUrl": "http://www.bls.gov/ces/",
       "firstDate": "1939-01-01",
-      "lastDate": "2026-10-01",
-      "observations": 1054,
-      "fredUpdated": "2026-11-06 09:43:20-06",
+      "lastDate": "2026-11-01",
+      "observations": 1055,
+      "fredUpdated": "2026-12-04 07:50:38-06",
       "fredUrl": "https://fred.stlouisfed.org/series/PAYEMS",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS",
       "localCsv": "/data/fred/PAYEMS.csv"
@@ -334,9 +334,9 @@
       "release": "Sahm Rule Recession Indicator",
       "releaseUrl": "http://www.hamiltonproject.org/assets/files/Sahm_web_20190506.pdf",
       "firstDate": "1959-12-01",
-      "lastDate": "2026-10-01",
-      "observations": 802,
-      "fredUpdated": "2026-11-06 09:47:24-06",
+      "lastDate": "2026-11-01",
+      "observations": 803,
+      "fredUpdated": "2026-12-04 07:55:26-06",
       "fredUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SAHMREALTIME",
       "localCsv": "/data/fred/SAHMREALTIME.csv"
