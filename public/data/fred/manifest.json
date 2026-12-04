@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T19:43:01.984Z",
+  "fetchedAt": "2026-12-04T22:00:35.654Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -28,9 +28,9 @@
       "release": "Interest Rate on Reserve Balances",
       "releaseUrl": "http://www.federalreserve.gov/monetarypolicy/reqresbalances.htm",
       "firstDate": "2021-07-29",
-      "lastDate": "2026-12-04",
-      "observations": 1955,
-      "fredUpdated": "2026-12-03 15:31:28-06",
+      "lastDate": "2026-12-07",
+      "observations": 1958,
+      "fredUpdated": "2026-12-04 15:31:39-06",
       "fredUrl": "https://fred.stlouisfed.org/series/IORB",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
       "localCsv": "/data/fred/IORB.csv"
@@ -96,9 +96,9 @@
       "release": "H.15 Selected Interest Rates",
       "releaseUrl": "http://www.federalreserve.gov/releases/h15/",
       "firstDate": "1976-06-01",
-      "lastDate": "2026-12-02",
-      "observations": 12622,
-      "fredUpdated": "2026-12-03 15:16:37-06",
+      "lastDate": "2026-12-03",
+      "observations": 12623,
+      "fredUpdated": "2026-12-04 15:16:40-06",
       "fredUrl": "https://fred.stlouisfed.org/series/DGS2",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "localCsv": "/data/fred/DGS2.csv"
@@ -113,9 +113,9 @@
       "release": "H.15 Selected Interest Rates",
       "releaseUrl": "http://www.federalreserve.gov/releases/h15/",
       "firstDate": "1962-01-02",
-      "lastDate": "2026-12-02",
-      "observations": 16214,
-      "fredUpdated": "2026-12-03 15:16:44-06",
+      "lastDate": "2026-12-03",
+      "observations": 16215,
+      "fredUpdated": "2026-12-04 15:16:50-06",
       "fredUrl": "https://fred.stlouisfed.org/series/DGS10",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "localCsv": "/data/fred/DGS10.csv"
@@ -436,9 +436,9 @@
       "release": "Supplemental Estimates, Motor Vehicles",
       "releaseUrl": "https://www.bea.gov/data/gdp/gross-domestic-product#collapse86",
       "firstDate": "1976-01-01",
-      "lastDate": "2026-10-01",
-      "observations": 610,
-      "fredUpdated": "2026-11-25 07:54:32-06",
+      "lastDate": "2026-11-01",
+      "observations": 611,
+      "fredUpdated": "2026-12-04 13:49:32-06",
       "fredUrl": "https://fred.stlouisfed.org/series/TOTALSA",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTALSA",
       "localCsv": "/data/fred/TOTALSA.csv"
