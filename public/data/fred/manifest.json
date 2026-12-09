@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T16:00:40.333Z",
+  "fetchedAt": "2026-12-09T19:00:35.427Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -268,7 +268,7 @@
       "firstDate": "2011-07-01",
       "lastDate": "2026-10-01",
       "observations": 62,
-      "fredUpdated": "2026-12-08 11:48:39-06",
+      "fredUpdated": "2026-12-09 11:55:33-06",
       "fredUrl": "https://fred.stlouisfed.org/series/GDPNOW",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPNOW",
       "localCsv": "/data/fred/GDPNOW.csv"
