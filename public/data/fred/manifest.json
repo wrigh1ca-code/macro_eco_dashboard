@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T22:23:26.817Z",
+  "fetchedAt": "2026-12-09T01:00:34.966Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -300,9 +300,9 @@
       "release": "Interest Rate Spreads",
       "releaseUrl": null,
       "firstDate": "1986-01-02",
-      "lastDate": "2026-12-04",
-      "observations": 10231,
-      "fredUpdated": "2026-12-07 21:45:30-06",
+      "lastDate": "2026-12-07",
+      "observations": 10232,
+      "fredUpdated": "2026-12-08 17:05:32-06",
       "fredUrl": "https://fred.stlouisfed.org/series/BAA10Y",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y",
       "localCsv": "/data/fred/BAA10Y.csv"
