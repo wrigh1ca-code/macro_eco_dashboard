@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T13:00:37.068Z",
+  "fetchedAt": "2026-12-10T16:00:37.896Z",
   "series": [
     {
       "id": "FEDFUNDS",
@@ -62,9 +62,9 @@
       "release": "Secured Overnight Financing Rate Data",
       "releaseUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "firstDate": "2018-04-03",
-      "lastDate": "2026-12-08",
-      "observations": 2168,
-      "fredUpdated": "2026-12-09 07:02:42-06",
+      "lastDate": "2026-12-09",
+      "observations": 2169,
+      "fredUpdated": "2026-12-10 07:02:21-06",
       "fredUrl": "https://fred.stlouisfed.org/series/SOFR",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
       "localCsv": "/data/fred/SOFR.csv"
@@ -147,9 +147,9 @@
       "release": "Consumer Price Index",
       "releaseUrl": "http://www.bls.gov/cpi/",
       "firstDate": "1947-01-01",
-      "lastDate": "2026-10-01",
-      "observations": 957,
-      "fredUpdated": "2026-11-10 08:12:46-06",
+      "lastDate": "2026-11-01",
+      "observations": 958,
+      "fredUpdated": "2026-12-10 08:03:39-06",
       "fredUrl": "https://fred.stlouisfed.org/series/CPIAUCSL",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
       "localCsv": "/data/fred/CPIAUCSL.csv"
@@ -164,9 +164,9 @@
       "release": "Consumer Price Index",
       "releaseUrl": "http://www.bls.gov/cpi/",
       "firstDate": "1957-01-01",
-      "lastDate": "2026-10-01",
-      "observations": 837,
-      "fredUpdated": "2026-11-10 08:13:38-06",
+      "lastDate": "2026-11-01",
+      "observations": 838,
+      "fredUpdated": "2026-12-10 08:04:16-06",
       "fredUrl": "https://fred.stlouisfed.org/series/CPILFESL",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL",
       "localCsv": "/data/fred/CPILFESL.csv"
