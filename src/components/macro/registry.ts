@@ -156,7 +156,7 @@ export interface TileSpec {
 
 export const TILES: TileSpec[] = [
   { key: 'COREPCE_YOY', label: 'Core PCE inflation', qualifier: "Fed's preferred gauge, YoY", freq: 'monthly', delta: v => signedPt(v, 1) },
-  { key: 'FEDFUNDS', label: 'Fed funds rate', qualifier: 'effective, monthly average', freq: 'monthly', delta: v => signedPt(v, 2) },
+  { key: 'FEDFUNDS', label: 'Fed funds rate', qualifier: 'effective, daily', freq: 'daily', delta: v => signedPt(v, 2) },
   { key: 'DGS10', label: '10-year Treasury', qualifier: 'constant maturity yield', freq: 'daily', delta: v => signedPt(v, 2) },
   { key: 'UNRATE', label: 'Unemployment rate', qualifier: 'U-3, seasonally adjusted', freq: 'monthly', delta: v => signedPt(v, 1) },
   { key: 'HOUST', label: 'Housing starts', qualifier: 'annualized units, monthly', freq: 'monthly', delta: v => signedUnits(v) },
@@ -171,7 +171,8 @@ export const PAYROLL_CLAMP = 1000;
 
 /** How each FRED series is used, for the Data & sources table. */
 export const USED_AS: Record<string, string> = {
-  FEDFUNDS: 'Fed funds rate, as published',
+  DFF: 'Fed funds rate, as published: the daily effective rate drawn in the rates chart and the tile',
+  FEDFUNDS: 'Monthly average of the effective fed funds rate, as published; used for the real policy rate (fed funds − core PCE, matched by month)',
   IORB: 'Interest rate the Fed pays banks on their reserves, as published (from July 29, 2021)',
   IOER: 'Interest rate on excess reserves, the rate IORB replaced; drawn as the same IORB line before July 29, 2021',
   SOFR: 'Secured overnight financing rate, as published (from April 2018)',
