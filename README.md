@@ -39,7 +39,8 @@ downloads every series to `public/data/fred/<ID>.csv` (untouched, exactly as FRE
 
 | Series | Used as | Cadence |
 |---|---|---|
-| `FEDFUNDS` | Fed funds effective rate | monthly |
+| `DFF` | Fed funds effective rate (chart and tile) | daily |
+| `FEDFUNDS` | Fed funds effective rate, monthly average; real rate = this − core PCE | monthly |
 | `DGS2`, `DGS10` | 2- and 10-year Treasury yields | daily |
 | `T10Y2Y` | 10y − 2y spread | daily |
 | `CPIAUCSL`, `CPILFESL` | Headline and core CPI, % change vs a year earlier | monthly |

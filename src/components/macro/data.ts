@@ -63,11 +63,16 @@ export function derive(b: Bundle): MacroData {
 
   const freqOf = (id: string): Freq => normFreq(b.series.find(s => s.id === id)?.frequency);
 
+  // The fed funds line and tile use the daily effective rate (DFF), so a rate move
+  // shows the next business day. The real rate stays on the monthly average
+  // (FEDFUNDS), since it is matched month by month against core PCE.
   const fedfunds = raw('FEDFUNDS');
+  const dff = optional('DFF');
+  const fedfundsDaily = dff.length ? dff : fedfunds;
   const corePce = yoy(raw('PCEPILFE'));
 
   const series: Record<Key, Series> = {
-    FEDFUNDS: fedfunds,
+    FEDFUNDS: fedfundsDaily,
     IORB: iorbFull,
     SOFR: optional('SOFR'),
     ONRRP: optional('RRPONTSYAWARD'),
@@ -100,7 +105,7 @@ export function derive(b: Bundle): MacroData {
   };
 
   const freq: Record<Key, Freq> = {
-    FEDFUNDS: freqOf('FEDFUNDS'),
+    FEDFUNDS: dff.length ? freqOf('DFF') : freqOf('FEDFUNDS'),
     IORB: 'daily',
     SOFR: 'daily',
     ONRRP: 'daily',
