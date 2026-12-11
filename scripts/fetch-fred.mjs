@@ -30,6 +30,7 @@ const OUT = join(ROOT, 'public', 'data', 'fred');
 
 // Order here is the order in the Data & sources table.
 const SERIES = [
+  'DFF',
   'FEDFUNDS',
   'IORB',
   'IOER',
@@ -64,6 +65,7 @@ const SERIES = [
 
 // Used only when the series page cannot be parsed.
 const FALLBACK = {
+  DFF: { name: 'Federal Funds Effective Rate', units: 'Percent', frequency: 'Daily, 7-Day', source: 'Board of Governors of the Federal Reserve System (US)', release: 'H.15 Selected Interest Rates' },
   FEDFUNDS: { name: 'Federal Funds Effective Rate', units: 'Percent', frequency: 'Monthly', source: 'Board of Governors of the Federal Reserve System (US)', release: 'H.15 Selected Interest Rates' },
   IORB: { name: 'Interest Rate on Reserve Balances (IORB Rate)', units: 'Percent', frequency: 'Daily, 7-Day', source: 'Board of Governors of the Federal Reserve System (US)', release: 'Interest Rate on Reserve Balances' },
   IOER: { name: 'Interest Rate on Excess Reserves (IOER Rate) (DISCONTINUED)', units: 'Percent', frequency: 'Daily, 7-Day', source: 'Board of Governors of the Federal Reserve System (US)', release: 'Interest Rate on Reserve Balances' },
