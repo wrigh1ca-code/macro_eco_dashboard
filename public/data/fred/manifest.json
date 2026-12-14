@@ -1,6 +1,23 @@
 {
-  "fetchedAt": "2026-12-14T16:00:38.212Z",
+  "fetchedAt": "2026-12-14T17:32:58.329Z",
   "series": [
+    {
+      "id": "DFF",
+      "name": "Federal Funds Effective Rate",
+      "units": "Percent",
+      "frequency": "Daily, 7-Day",
+      "source": "Board of Governors of the Federal Reserve System (US)",
+      "sourceUrl": "https://www.federalreserve.gov",
+      "release": "H.15 Selected Interest Rates",
+      "releaseUrl": "http://www.federalreserve.gov/releases/h15/",
+      "firstDate": "1954-07-01",
+      "lastDate": "2026-12-10",
+      "observations": 26461,
+      "fredUpdated": "2026-12-11 15:16:38-06",
+      "fredUrl": "https://fred.stlouisfed.org/series/DFF",
+      "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
+      "localCsv": "/data/fred/DFF.csv"
+    },
     {
       "id": "FEDFUNDS",
       "name": "Federal Funds Effective Rate",
