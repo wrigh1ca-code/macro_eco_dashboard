@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T13:00:46.797Z",
+  "fetchedAt": "2026-12-16T16:00:39.726Z",
   "series": [
     {
       "id": "DFF",
@@ -79,9 +79,9 @@
       "release": "Secured Overnight Financing Rate Data",
       "releaseUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "firstDate": "2018-04-03",
-      "lastDate": "2026-12-14",
-      "observations": 2172,
-      "fredUpdated": "2026-12-15 07:02:28-06",
+      "lastDate": "2026-12-15",
+      "observations": 2173,
+      "fredUpdated": "2026-12-16 07:02:31-06",
       "fredUrl": "https://fred.stlouisfed.org/series/SOFR",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
       "localCsv": "/data/fred/SOFR.csv"
@@ -521,9 +521,9 @@
       "release": "Advance Monthly Sales for Retail and Food Services",
       "releaseUrl": "http://www.census.gov/retail/",
       "firstDate": "1992-01-01",
-      "lastDate": "2026-10-01",
-      "observations": 418,
-      "fredUpdated": "2026-11-17 07:36:38-06",
+      "lastDate": "2026-11-01",
+      "observations": 419,
+      "fredUpdated": "2026-12-16 07:37:29-06",
       "fredUrl": "https://fred.stlouisfed.org/series/RSAFS",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RSAFS",
       "localCsv": "/data/fred/RSAFS.csv"
