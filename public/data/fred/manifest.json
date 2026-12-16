@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T20:16:09.549Z",
+  "fetchedAt": "2026-12-16T22:00:36.007Z",
   "series": [
     {
       "id": "DFF",
@@ -11,9 +11,9 @@
       "release": "H.15 Selected Interest Rates",
       "releaseUrl": "http://www.federalreserve.gov/releases/h15/",
       "firstDate": "1954-07-01",
-      "lastDate": "2026-12-14",
-      "observations": 26465,
-      "fredUpdated": "2026-12-15 15:16:53-06",
+      "lastDate": "2026-12-15",
+      "observations": 26466,
+      "fredUpdated": "2026-12-16 15:16:43-06",
       "fredUrl": "https://fred.stlouisfed.org/series/DFF",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
       "localCsv": "/data/fred/DFF.csv"
@@ -45,9 +45,9 @@
       "release": "Interest Rate on Reserve Balances",
       "releaseUrl": "http://www.federalreserve.gov/monetarypolicy/reqresbalances.htm",
       "firstDate": "2021-07-29",
-      "lastDate": "2026-12-16",
-      "observations": 1967,
-      "fredUpdated": "2026-12-15 15:31:27-06",
+      "lastDate": "2026-12-17",
+      "observations": 1968,
+      "fredUpdated": "2026-12-16 15:44:28-06",
       "fredUrl": "https://fred.stlouisfed.org/series/IORB",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
       "localCsv": "/data/fred/IORB.csv"
@@ -113,9 +113,9 @@
       "release": "H.15 Selected Interest Rates",
       "releaseUrl": "http://www.federalreserve.gov/releases/h15/",
       "firstDate": "1976-06-01",
-      "lastDate": "2026-12-14",
-      "observations": 12630,
-      "fredUpdated": "2026-12-15 15:16:54-06",
+      "lastDate": "2026-12-15",
+      "observations": 12631,
+      "fredUpdated": "2026-12-16 15:16:50-06",
       "fredUrl": "https://fred.stlouisfed.org/series/DGS2",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
       "localCsv": "/data/fred/DGS2.csv"
@@ -130,9 +130,9 @@
       "release": "H.15 Selected Interest Rates",
       "releaseUrl": "http://www.federalreserve.gov/releases/h15/",
       "firstDate": "1962-01-02",
-      "lastDate": "2026-12-14",
-      "observations": 16222,
-      "fredUpdated": "2026-12-15 15:16:56-06",
+      "lastDate": "2026-12-15",
+      "observations": 16223,
+      "fredUpdated": "2026-12-16 15:16:50-06",
       "fredUrl": "https://fred.stlouisfed.org/series/DGS10",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
       "localCsv": "/data/fred/DGS10.csv"
