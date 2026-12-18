@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T16:00:41.295Z",
+  "fetchedAt": "2026-12-18T16:45:49.155Z",
   "series": [
     {
       "id": "DFF",
@@ -487,9 +487,9 @@
       "release": "Surveys of Consumers",
       "releaseUrl": "http://www.sca.isr.umich.edu/",
       "firstDate": "1952-11-01",
-      "lastDate": "2026-10-01",
-      "observations": 678,
-      "fredUpdated": "2026-11-20 10:33:19-06",
+      "lastDate": "2026-11-01",
+      "observations": 679,
+      "fredUpdated": "2026-12-18 10:40:28-06",
       "fredUrl": "https://fred.stlouisfed.org/series/UMCSENT",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT",
       "localCsv": "/data/fred/UMCSENT.csv"
