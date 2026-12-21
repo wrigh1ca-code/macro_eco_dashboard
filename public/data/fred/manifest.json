@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T13:00:40.785Z",
+  "fetchedAt": "2026-12-21T16:00:42.884Z",
   "series": [
     {
       "id": "DFF",
@@ -79,9 +79,9 @@
       "release": "Secured Overnight Financing Rate Data",
       "releaseUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "firstDate": "2018-04-03",
-      "lastDate": "2026-12-17",
-      "observations": 2175,
-      "fredUpdated": "2026-12-18 07:02:37-06",
+      "lastDate": "2026-12-18",
+      "observations": 2176,
+      "fredUpdated": "2026-12-21 07:02:34-06",
       "fredUrl": "https://fred.stlouisfed.org/series/SOFR",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
       "localCsv": "/data/fred/SOFR.csv"
@@ -470,9 +470,9 @@
       "release": "Chicago Fed National Activity Index",
       "releaseUrl": "https://www.chicagofed.org/research/data/cfnai/current-data",
       "firstDate": "1967-03-01",
-      "lastDate": "2026-10-01",
-      "observations": 716,
-      "fredUpdated": "2026-11-23 07:35:32-06",
+      "lastDate": "2026-11-01",
+      "observations": 717,
+      "fredUpdated": "2026-12-21 07:35:22-06",
       "fredUrl": "https://fred.stlouisfed.org/series/CFNAI",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CFNAI",
       "localCsv": "/data/fred/CFNAI.csv"
