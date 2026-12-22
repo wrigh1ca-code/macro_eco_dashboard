@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T13:00:41.496Z",
+  "fetchedAt": "2026-12-22T16:00:44.219Z",
   "series": [
     {
       "id": "DFF",
@@ -79,9 +79,9 @@
       "release": "Secured Overnight Financing Rate Data",
       "releaseUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "firstDate": "2018-04-03",
-      "lastDate": "2026-12-18",
-      "observations": 2176,
-      "fredUpdated": "2026-12-21 07:02:34-06",
+      "lastDate": "2026-12-21",
+      "observations": 2177,
+      "fredUpdated": "2026-12-22 07:02:36-06",
       "fredUrl": "https://fred.stlouisfed.org/series/SOFR",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
       "localCsv": "/data/fred/SOFR.csv"
