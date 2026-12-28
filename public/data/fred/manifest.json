@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T21:29:05.235Z",
+  "fetchedAt": "2026-12-28T22:00:42.479Z",
   "series": [
     {
       "id": "DFF",
@@ -45,9 +45,9 @@
       "release": "Interest Rate on Reserve Balances",
       "releaseUrl": "http://www.federalreserve.gov/monetarypolicy/reqresbalances.htm",
       "firstDate": "2021-07-29",
-      "lastDate": "2026-12-28",
-      "observations": 1979,
-      "fredUpdated": "2026-12-23 15:31:58-06",
+      "lastDate": "2026-12-29",
+      "observations": 1980,
+      "fredUpdated": "2026-12-28 15:36:43-06",
       "fredUrl": "https://fred.stlouisfed.org/series/IORB",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
       "localCsv": "/data/fred/IORB.csv"
