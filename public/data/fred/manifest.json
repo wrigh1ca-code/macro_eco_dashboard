@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T16:00:41.333Z",
+  "fetchedAt": "2026-12-29T18:49:32.367Z",
   "series": [
     {
       "id": "DFF",
@@ -419,9 +419,9 @@
       "release": "S&P Cotality Case-Shiller Home Price Indices",
       "releaseUrl": "https://www.spglobal.com/spdji/en/index-family/indicators/sp-corelogic-case-shiller/sp-corelogic-case-shiller-composite/#overview",
       "firstDate": "1987-01-01",
-      "lastDate": "2026-09-01",
-      "observations": 477,
-      "fredUpdated": "2026-11-24 11:07:58-06",
+      "lastDate": "2026-10-01",
+      "observations": 478,
+      "fredUpdated": "2026-12-29 11:09:33-06",
       "fredUrl": "https://fred.stlouisfed.org/series/CSUSHPINSA",
       "csvUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA",
       "localCsv": "/data/fred/CSUSHPINSA.csv"
